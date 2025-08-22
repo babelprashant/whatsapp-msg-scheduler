@@ -1,0 +1,30 @@
+{
+  "name": "goodmorning-saas",
+  "version": "1.0.0",
+  "description": "A micro-SaaS for sending daily Good Morning WhatsApp messages with user photos",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "keywords": ["whatsapp", "saas", "goodmorning", "messaging", "automation"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.1",
+    "canvas": "^2.11.2",
+    "whatsapp-web.js": "^1.23.0",
+    "qrcode-terminal": "^0.12.0",
+    "winston": "^3.11.0",
+    "node-cron": "^3.0.2",
+    "path": "^0.12.7",
+    "fs-extra": "^11.1.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+} 
